@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>分类 · FDE 社区（AI STEAM 社区版）</title>
+<meta name="description" content="按分类组织的技术内容社区：FDE 工坊、AI STEAM 逐条付费可用、公开构建、研究与复现、Agent 商业与协议、义乌现场。内容全部来自真实资产。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232d68ff'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='white'%3EF%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="./assets/style.css">
+</head><body>
+<nav class="nav"><div class="in">
+  <div class="brand"><i>FDE</i>社区 · AI STEAM 社区版</div>
+  <a class="lk on" href="#cats">分类</a>
+  <a class="lk" href="#feed">最新内容</a>
+  <a class="lk" href="./GOVERNANCE.md">社区共治</a>
+  <a class="lk" href="https://sinyu1998-eng.github.io/delivery/" target="_blank" rel="noopener">交付总台</a>
+  <span class="sp"></span>
+  <a class="lk" href="https://sinyu1998-eng.github.io/ai-steam/" target="_blank" rel="noopener">逐条付费可用 →</a>
+</div></nav>
+
+<div class="wrap">
+  <section class="hero">
+    <h1>按分类读，按条目用：把做过的事变成可核验的能力</h1>
+    <p>这是一个按分类组织的技术内容社区，也是 AI STEAM 项目的社区化形态。分类导航 + 内容流 + 标签 + 来源，学与用的入口分开：文章是真实备稿，Skill / Agent 是逐条付费后可用的真条目，线上页面都经过 HTTP 200 复验。</p>
+    <div class="hs"><span>分类导航</span><span>内容流与标签</span><span>逐条付费可用</span><span>E d25519 本地验签</span><span>Build in public</span><span>CPK v1.0.14 · EXP-22</span></div>
+  </section>
+
+  <h2 class="sec" id="cats">分类</h2>
+  <div class="cats" id="cats"></div>
+
+  <div class="main">
+    <div>
+      <h2 class="sec">最新内容 <span id="count" style="font-size:13px;color:#6b7a90;font-weight:400;margin-left:8px"></span></h2>
+      <div class="tools">
+        <input id="q" placeholder="搜索标题、摘要、标签或来源文件" aria-label="搜索内容">
+        <button class="btn" id="unlockBtn">仅看已解锁条目</button>
+        <button class="btn" id="clear">清空筛选</button>
+      </div>
+      <div style="font-size:12.5px;color:#6b7a90;margin:0 0 9px" id="taghint"></div>
+      <div class="feed" id="feed"></div>
+    </div>
+    <aside class="side">
+      <div class="box"><h3>Live Metrics（可核验）</h3><div id="metrics"></div>
+        <div class="kv" style="margin-top:8px"><span>运行时实验号</span><b id="exp">—</b></div>
+        <div class="kv"><span>数据生成时间</span><b id="gen" style="font-size:11px">—</b></div>
+      </div>
+      <div class="box"><h3>标签云</h3><div class="cloud" id="cloud"></div></div>
+      <div class="box"><h3>学与用怎么分开</h3>
+        <div class="note">文章条目是公众号备稿，<b>未发布</b>，因此不提供公众号链接；Skill / Agent 条目链接到已上线的 <code>/ai-steam/</code> 详情页，用 Ed25519 授权码本地验签后使用。「仅看已解锁条目」只读浏览器本地存储并用公钥复验，不签发、不伪造、不上传数据。</div>
+      </div>
+      <div class="box"><h3>状态声明</h3>
+        <p style="font-size:12.8px;color:#6b7a90;margin:0">不编造发布时间、不虚构条目、不刷活跃、不显示收款码与支付链接；未实现的不写成已实现，未发布的不写成已发布。数据来源与生成时间见侧栏，可重跑 <code>inventory.py</code> + <code>build_site.py</code> 复验。</p>
+      </div>
+    </aside>
+  </div>
+
+  <footer>FDE 社区 · AI STEAM 社区版｜分类页形态参考公开技术社区的信息架构，品牌、文案、图片与内容均为原创 / 真实资产｜CPK v1.0.14 统一浮标与 A/B 分桶</footer>
+</div>
+
+<div class="mask" id="mask"><div class="modal" id="modal"></div></div>
+<script src="./assets/app.js"></script>
+<!-- CPK v1.0.14 · Contact / Pay / Agent / A-B · 一处配置全站生效 -->
+<script src="https://sinyu1998-eng.github.io/pay/kit/config.js?v=1.0.14"></script>
+<script src="https://sinyu1998-eng.github.io/pay/kit/contact-pay-kit.js?v=1.0.14"></script>
+</body></html>

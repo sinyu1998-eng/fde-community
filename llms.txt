@@ -1,0 +1,29 @@
+# FDE 社区 · AI STEAM 社区版
+> 机器可读索引。内容全部来自真实资产，不虚构条目、不编造发布时间。
+
+Home            https://sinyu1998-eng.github.io/fde-community/
+Content index   https://sinyu1998-eng.github.io/fde-community/content.json
+Public key      https://sinyu1998-eng.github.io/fde-community/access/pubkey.json
+Governance      https://sinyu1998-eng.github.io/fde-community/GOVERNANCE.md
+README          https://sinyu1998-eng.github.io/fde-community/README.md
+Delivery index  https://sinyu1998-eng.github.io/delivery/
+AI STEAM        https://sinyu1998-eng.github.io/ai-steam/
+Build log       https://sinyu1998-eng.github.io/buildinpublic/
+Repro lab       https://sinyu1998-eng.github.io/research-repro/
+A2A counter     https://sinyu1998-eng.github.io/a2a/
+
+## Categories
+FDE 工坊与前向部署 / AI STEAM Skill / AI STEAM Agent / 公开构建与合规 / 研究与复现 / Agent 商业与协议 / 义乌与出海现场
+
+## Facts
+Content items     41 (18 article drafts + 8 STEAM items + 15 live pages)
+Live channels     15/15 HTTP 200 (measured by inventory.py)
+Local dirs        170, local files 3943 (filesystem scan, not online assets)
+CPK               v1.0.14, experiment EXP-22 (EXP-23 for /delivery/)
+Payment           config.js pay section still null; no QR code, no payment link
+Agent endpoint    null; never faked as a working chatbot
+
+## Boundaries
+Original information architecture inspired by public technical community category pages;
+no brand, wording, image or content copied. No login, no commit/PR on behalf of user,
+no fabricated publication dates, no star/contribution farming.

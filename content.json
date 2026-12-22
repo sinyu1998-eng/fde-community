@@ -1,0 +1,735 @@
+{
+ "generated_at": "2026-12-22T13:42:54+08:00",
+ "source": "wechat_articles/*.md + AI_STEAM 01_条目清单与证据.md + inventory.py 实测渠道",
+ "categories": [
+  {
+   "id": "fde",
+   "name": "FDE 工坊与前向部署",
+   "desc": "人做过的每一步都要变成可复用 AI 能力",
+   "icon": "F"
+  },
+  {
+   "id": "steam-skill",
+   "name": "AI STEAM · Skill",
+   "desc": "7 个真实 skill 条目，逐条付费后使用",
+   "icon": "S"
+  },
+  {
+   "id": "steam-agent",
+   "name": "AI STEAM · Agent",
+   "desc": "端点未启用时明确显示接入中，不伪装 AI",
+   "icon": "A"
+  },
+  {
+   "id": "build",
+   "name": "公开构建与合规",
+   "desc": "构建日志、贡献纪律与状态真实性",
+   "icon": "B"
+  },
+  {
+   "id": "research",
+   "name": "研究与复现",
+   "desc": "复现性分级矩阵、对标与可复现规格",
+   "icon": "R"
+  },
+  {
+   "id": "commerce",
+   "name": "Agent 商业与协议",
+   "desc": "算力价格台、交付柜台、SDK 与统一接入",
+   "icon": "C"
+  },
+  {
+   "id": "field",
+   "name": "义乌与出海现场",
+   "desc": "跨境现场、沙龙、库存与产品叙事",
+   "icon": "Y"
+  }
+ ],
+ "metrics": {
+  "local_dirs": 170,
+  "local_files": 3943,
+  "channels_200": 15,
+  "channels_checked": 15,
+  "articles": 18,
+  "steam_items": 8,
+  "cpk": "v1.0.14"
+ },
+ "items": [
+  {
+   "id": "ART-01",
+   "num": "01",
+   "type": "article",
+   "category": "field",
+   "title": "在义乌做了8年外贸，我把工厂跨境最痛的3个地方画了下来",
+   "summary": "这是云帆出海 CloudSail 公众号的第 1 篇。我们不说自己是谁，先说你每天在烦什么。",
+   "tags": [
+    "义乌",
+    "CloudSail",
+    "出海"
+   ],
+   "author": "黄倩如 · 云帆出海 CloudSail",
+   "source": "wechat_articles/01_义乌工厂跨境三大痛点.md",
+   "url": null,
+   "state": "备稿 · 未发布"
+  },
+  {
+   "id": "ART-02",
+   "num": "02",
+   "type": "article",
+   "category": "field",
+   "title": "把库存变成现金流：一个真实订单，演示货怎么从仓库走到账户",
+   "summary": "上篇我们聊了工厂跨境的 3 大痛点。这篇直接上方法——怎么让压在仓库里的货，变成账上的钱。",
+   "tags": [
+    "CloudSail",
+    "库存"
+   ],
+   "author": "黄倩如 · 云帆出海 CloudSail",
+   "source": "wechat_articles/02_CloudSail库存变现金流.md",
+   "url": null,
+   "state": "备稿 · 未发布"
+  },
+  {
+   "id": "ART-03",
+   "num": "03",
+   "type": "article",
+   "category": "field",
+   "title": "2026 跨境风向：中小卖家靠\"系统\"降本，已经从加分项变成必选项",
+   "summary": "前两篇聊了痛点和实操。这篇抬头看一眼趋势——为什么今年开始，不上系统的小卖家会越来越难。",
+   "tags": [
+    "CloudSail",
+    "出海"
+   ],
+   "author": "黄倩如 · 云帆出海 CloudSail",
+   "source": "wechat_articles/03_2026跨境SaaS趋势.md",
+   "url": null,
+   "state": "备稿 · 未发布"
+  },
+  {
+   "id": "ART-04",
+   "num": "04",
+   "type": "article",
+   "category": "field",
+   "title": "做了8个月，我们第一次正式介绍 CloudSail：把工厂的货、客、钱跑成一条线",
+   "summary": "关注我们的老朋友知道，前面几篇我们都在讲\"外贸实战方法\"。今天第一次正式聊我们自己——云帆出海 CloudSail（云端售卖）到底是什么。",
+   "tags": [
+    "CloudSail",
+    "出海"
+   ],
+   "author": "黄倩如 · 云帆出海 CloudSail",
+   "source": "wechat_articles/04_CloudSail产品正式介绍.md",
+   "url": null,
+   "state": "备稿 · 未发布"
+  },
+  {
+   "id": "ART-05",
+   "num": "05",
+   "type": "article",
+   "category": "field",
+   "title": "在义乌，11月8日这场出海沙龙，我们只干一件事：帮你把货卖出去",
+   "summary": "不讲课、不发资料、不卖课。我们把工厂和货客，撮合到同一张桌子上。",
+   "tags": [
+    "义乌",
+    "出海",
+    "沙龙"
+   ],
+   "author": "黄倩如 · 云帆出海 CloudSail",
+   "source": "wechat_articles/05_义乌出海实战沙龙.md",
+   "url": null,
+   "state": "备稿 · 未发布"
+  },
+  {
+   "id": "ART-06",
+   "num": "06",
+   "type": "article",
+   "category": "field",
+   "title": "我们在义乌建了个出海老板群，90天里发生了什么",
+   "summary": "不是广告群，是义乌工厂主、货客和卖家，每周一起解决一个真实出海难题。",
+   "tags": [
+    "义乌",
+    "出海"
+   ],
+   "author": "黄倩如 · 云帆出海 CloudSail",
+   "source": "wechat_articles/06_出海老板社群90天.md",
+   "url": null,
+   "state": "备稿 · 未发布"
+  },
+  {
+   "id": "ART-07",
+   "num": "07",
+   "type": "article",
+   "category": "field",
+   "title": "11月8日义乌沙龙：带订单来，我们用 CloudSail 当场帮你跑通",
+   "summary": "不讲课、不卖课。带一单你卡住的生意来，我们用系统当场演示它怎么从询盘走到回款。",
+   "tags": [
+    "义乌",
+    "CloudSail",
+    "沙龙"
+   ],
+   "author": "黄倩如 · 云帆出海 CloudSail",
+   "source": "wechat_articles/07_沙龙带订单来跑通.md",
+   "url": null,
+   "state": "备稿 · 未发布"
+  },
+  {
+   "id": "ART-08",
+   "num": "08",
+   "type": "article",
+   "category": "field",
+   "title": "一场沙龙，我们现场把一单货从仓库跑到了账户",
+   "summary": "沙龙上，一位工厂主递来一单卡了三周的生意。我们用 CloudSail，15分钟把它跑通了。",
+   "tags": [
+    "CloudSail",
+    "沙龙"
+   ],
+   "author": "黄倩如 · 云帆出海 CloudSail",
+   "source": "wechat_articles/08_沙龙现场跑通一单.md",
+   "url": null,
+   "state": "备稿 · 未发布"
+  },
+  {
+   "id": "ART-09",
+   "num": "09",
+   "type": "article",
+   "category": "fde",
+   "title": "软件解决不了的部分，我们派人帮你做：CloudSail 陪跑服务",
+   "summary": "系统能管货、管钱、管履约，但选品、合规、代运营这些\"人\"的事，我们派人帮你做。",
+   "tags": [
+    "CloudSail",
+    "合规"
+   ],
+   "author": "黄倩如 · 云帆出海 CloudSail",
+   "source": "wechat_articles/09_软件解决不了派人做.md",
+   "url": null,
+   "state": "备稿 · 未发布"
+  },
+  {
+   "id": "ART-10",
+   "num": "10",
+   "type": "article",
+   "category": "field",
+   "title": "我们在义乌建了个出海老板群，90天里发生了什么",
+   "summary": "What happened in 90 days inside our Yiwu export founders' group",
+   "tags": [
+    "义乌",
+    "出海",
+    "双语"
+   ],
+   "author": "黄倩如 · 云帆出海 CloudSail",
+   "source": "wechat_articles/10_社群双语.md",
+   "url": null,
+   "state": "备稿 · 未发布"
+  },
+  {
+   "id": "ART-11",
+   "num": "11",
+   "type": "article",
+   "category": "field",
+   "title": "11月8日义乌沙龙：带订单来，我们用 CloudSail 当场帮你跑通",
+   "summary": "Yiwu Salon · Nov 8: Bring your orders, we'll run them live with CloudSail",
+   "tags": [
+    "义乌",
+    "CloudSail",
+    "沙龙",
+    "双语"
+   ],
+   "author": "黄倩如 · 云帆出海 CloudSail",
+   "source": "wechat_articles/11_沙龙官宣双语.md",
+   "url": null,
+   "state": "备稿 · 未发布"
+  },
+  {
+   "id": "ART-12",
+   "num": "12",
+   "type": "article",
+   "category": "field",
+   "title": "一场沙龙，我们现场把一单货从仓库跑到了账户",
+   "summary": "At one salon, we ran a real order from warehouse to bank account — live",
+   "tags": [
+    "沙龙",
+    "双语"
+   ],
+   "author": "黄倩如 · 云帆出海 CloudSail",
+   "source": "wechat_articles/12_沙龙复盘双语.md",
+   "url": null,
+   "state": "备稿 · 未发布"
+  },
+  {
+   "id": "ART-13",
+   "num": "13",
+   "type": "article",
+   "category": "fde",
+   "title": "软件解决不了的部分，我们派人帮你做：CloudSail 陪跑服务",
+   "summary": "Where software stops, we step in: CloudSail Done-for-You Service",
+   "tags": [
+    "CloudSail",
+    "双语"
+   ],
+   "author": "黄倩如 · 云帆出海 CloudSail",
+   "source": "wechat_articles/13_服务双语.md",
+   "url": null,
+   "state": "备稿 · 未发布"
+  },
+  {
+   "id": "ART-14",
+   "num": "14",
+   "type": "article",
+   "category": "field",
+   "title": "在工博会看了一天“智能”，我发现跨境出海最缺的也是一颗“大脑”",
+   "summary": "10月12日，上海。中国工博会（CIIF 2026）新一代智能制造发展论坛的现场，汇川技术的演讲大屏上打出一行字：",
+   "tags": [
+    "出海"
+   ],
+   "author": "黄倩如 · 云帆出海 CloudSail",
+   "source": "wechat_articles/14_工博会大脑.md",
+   "url": null,
+   "state": "备稿 · 未发布"
+  },
+  {
+   "id": "ART-15",
+   "num": "15",
+   "type": "article",
+   "category": "field",
+   "title": "库存不是压出来的，是算出来的",
+   "summary": "补多了，钱压在海上和仓里；补少了，断货断得心疼。滞销的货舍不得清，越放越贬值；爆款不敢多备，眼睁睁看着断货。",
+   "tags": [
+    "库存"
+   ],
+   "author": "黄倩如 · 云帆出海 CloudSail",
+   "source": "wechat_articles/15_库存大脑.md",
+   "url": null,
+   "state": "备稿 · 未发布"
+  },
+  {
+   "id": "ART-16",
+   "num": "16",
+   "type": "article",
+   "category": "field",
+   "title": "后台要“出海资料”的朋友，清单和工具都在这篇里",
+   "summary": "先说抱歉：这一期的线下活动还在筹备，具体时间定了会第一时间在公众号公布，不搞虚的。但资料不用等——今天这篇把东西一次给全。",
+   "tags": [
+    "出海"
+   ],
+   "author": "黄倩如 · 云帆出海 CloudSail",
+   "source": "wechat_articles/16_资料领取.md",
+   "url": null,
+   "state": "备稿 · 未发布"
+  },
+  {
+   "id": "ART-17",
+   "num": "17",
+   "type": "article",
+   "category": "fde",
+   "title": "在义乌，我们不开课，开一个 FDE 工坊：人做过的每一步，都得变成 AI 能力",
+   "summary": "不讲课、不发资料、不卖课。一支前向部署小队进你的经营现场，结项必须交三样东西。",
+   "tags": [
+    "FDE",
+    "义乌",
+    "工坊"
+   ],
+   "author": "黄倩如 · 云帆出海 CloudSail",
+   "source": "wechat_articles/17_义乌FDE工坊.md",
+   "url": null,
+   "state": "备稿 · 未发布"
+  },
+  {
+   "id": "ART-18",
+   "num": "18",
+   "type": "article",
+   "category": "build",
+   "title": "不刷活跃，只留痕迹：我们把「10 个不同日期」写成了台账",
+   "summary": "同一天交十个 Commit 只算一个活跃日。最近读的一份开发者指南，把我们工坊里那条「可核验存证」讲得更狠。",
+   "tags": [
+    "工坊",
+    "存证",
+    "台账"
+   ],
+   "author": "黄倩如 · 云帆出海 CloudSail",
+   "source": "wechat_articles/18_不刷活跃只留痕迹.md",
+   "url": null,
+   "state": "备稿 · 未发布"
+  },
+  {
+   "id": "S01",
+   "num": "S01",
+   "type": "item",
+   "category": "steam-skill",
+   "title": "九段跟单状态机",
+   "summary": "把一笔外贸询盘从线索到收汇拆成九个可复用状态，状态迁移由纯函数驱动，超时与责任人显式可查。",
+   "tags": [
+    "履约",
+    "状态机",
+    " nine_stage.py"
+   ],
+   "author": "云帆出海 CloudSail · AI STEAM",
+   "source": "AI_STEAM_逐条付费可用_2026-12-18/01_条目清单与证据.md",
+   "url": "/ai-steam/skills/nine-stage/",
+   "state": "逐条付费可用"
+  },
+  {
+   "id": "S02",
+   "num": "S02",
+   "type": "item",
+   "category": "steam-skill",
+   "title": "分录级成本账本",
+   "summary": "按分录记录一单的每一项成本与收入，支持复算毛利，避免「月底才知道赚没赚」。",
+   "tags": [
+    "核算",
+    "账本",
+    "ledger.py"
+   ],
+   "author": "云帆出海 CloudSail · AI STEAM",
+   "source": "AI_STEAM_逐条付费可用_2026-12-18/01_条目清单与证据.md",
+   "url": "/ai-steam/skills/cost-ledger/",
+   "state": "逐条付费可用"
+  },
+  {
+   "id": "S03",
+   "num": "S03",
+   "type": "item",
+   "category": "steam-skill",
+   "title": "保本报价纯函数",
+   "summary": "把保本价、毛利、补货点、诊断评分做成可单测的纯函数；金额不由大模型生成，可复算、可审计。",
+   "tags": [
+    "定价",
+    "确定性",
+    "pricing.py"
+   ],
+   "author": "云帆出海 CloudSail · AI STEAM",
+   "source": "AI_STEAM_逐条付费可用_2026-12-18/01_条目清单与证据.md",
+   "url": "/ai-steam/skills/floor-pricing/",
+   "state": "逐条付费可用"
+  },
+  {
+   "id": "S04",
+   "num": "S04",
+   "type": "item",
+   "category": "steam-skill",
+   "title": "连接器基座",
+   "summary": "统一的连接器抽象：把店铺、邮件、聊天等外部数据源收敛成同一套结构化事件契约。",
+   "tags": [
+    "集成",
+    "基座",
+    "core.py"
+   ],
+   "author": "云帆出海 CloudSail · AI STEAM",
+   "source": "AI_STEAM_逐条付费可用_2026-12-18/01_条目清单与证据.md",
+   "url": "/ai-steam/skills/connector-core/",
+   "state": "逐条付费可用"
+  },
+  {
+   "id": "S05",
+   "num": "S05",
+   "type": "item",
+   "category": "steam-skill",
+   "title": "可验证履约事件合约原型",
+   "summary": "Solidity 原型：把关键单据与验货结果哈希存证，配合按验货结果触发的托管放款。",
+   "tags": [
+    "存证",
+    "Solidity",
+    "VTEP"
+   ],
+   "author": "云帆出海 CloudSail · AI STEAM",
+   "source": "AI_STEAM_逐条付费可用_2026-12-18/01_条目清单与证据.md",
+   "url": "/ai-steam/skills/trade-event-proof/",
+   "state": "逐条付费可用"
+  },
+  {
+   "id": "S06",
+   "num": "S06",
+   "type": "item",
+   "category": "steam-skill",
+   "title": "全站统一接入组件",
+   "summary": "一处配置、全站生效的联系/付款/A-B 组件：config.js 是唯一配置源，contact-pay-kit.js 注入任意站点即可用。",
+   "tags": [
+    "接入",
+    "增长",
+    "CPK"
+   ],
+   "author": "云帆出海 CloudSail · AI STEAM",
+   "source": "AI_STEAM_逐条付费可用_2026-12-18/01_条目清单与证据.md",
+   "url": "/ai-steam/skills/cpk-unified-kit/",
+   "state": "逐条付费可用"
+  },
+  {
+   "id": "S07",
+   "num": "S07",
+   "type": "item",
+   "category": "steam-skill",
+   "title": "上下层上下文提炼链",
+   "summary": "L0 Source 证据 → L1 Memory 决策约束 → L2 Handoff 交接 → L3 Experience 的分层提炼方法。",
+   "tags": [
+    "上下文",
+    "工程",
+    "PowerContext"
+   ],
+   "author": "云帆出海 CloudSail · AI STEAM",
+   "source": "AI_STEAM_逐条付费可用_2026-12-18/01_条目清单与证据.md",
+   "url": "/ai-steam/skills/context-layer/",
+   "state": "逐条付费可用"
+  },
+  {
+   "id": "A01",
+   "num": "A01",
+   "type": "item",
+   "category": "steam-agent",
+   "title": "CloudSail Assistant",
+   "summary": "统一组件里已预留的 AI Agent 挂点：POST 一个已部署的 HTTPS webhook 即可在站内直接对话；未配端点时不伪装成 AI。",
+   "tags": [
+    "问答",
+    "Agent",
+    "endpoint=null"
+   ],
+   "author": "云帆出海 CloudSail · AI STEAM",
+   "source": "AI_STEAM_逐条付费可用_2026-12-18/01_条目清单与证据.md",
+   "url": "/ai-steam/agents/cloudsail-assistant/",
+   "state": "逐条付费可用"
+  },
+  {
+   "id": "PAGE-buildinpublic",
+   "num": "",
+   "type": "page",
+   "category": "build",
+   "title": "Build in Public 公开构建页",
+   "summary": "构建日志、CHANGELOG、llms.txt 与两个真实 bug 的修正留痕。",
+   "tags": [
+    "build in public",
+    "构建日志"
+   ],
+   "author": "云帆出海 CloudSail",
+   "source": "GitHub Pages（HTTP 200 实测）",
+   "url": "https://sinyu1998-eng.github.io/buildinpublic/",
+   "state": "线上 200"
+  },
+  {
+   "id": "PAGE-research-repro",
+   "num": "",
+   "type": "page",
+   "category": "research",
+   "title": "科研成果复现台",
+   "summary": "12 条研究条目的复现性分级矩阵、方法骨架、VTEP 清单与社区共治章程；只到规格与方法级。",
+   "tags": [
+    "复现",
+    "矩阵",
+    "L1"
+   ],
+   "author": "云帆出海 CloudSail",
+   "source": "GitHub Pages（HTTP 200 实测）",
+   "url": "https://sinyu1998-eng.github.io/research-repro/",
+   "state": "线上 200"
+  },
+  {
+   "id": "PAGE-a2a",
+   "num": "",
+   "type": "page",
+   "category": "commerce",
+   "title": "A2A 交付柜台",
+   "summary": "可交互 TaskEnvelope 状态机：报价、验收标准、证据、结算单绑成一份可核验记录，金额标注推演。",
+   "tags": [
+    "A2A",
+    "结算凭证",
+    "model_only"
+   ],
+   "author": "云帆出海 CloudSail",
+   "source": "GitHub Pages（HTTP 200 实测）",
+   "url": "https://sinyu1998-eng.github.io/a2a/",
+   "state": "线上 200"
+  },
+  {
+   "id": "PAGE-compute",
+   "num": "",
+   "type": "page",
+   "category": "commerce",
+   "title": "GPT 算力价格台",
+   "summary": "把算力资源标价成目录，供询价与购买入口使用；标价非成交价。",
+   "tags": [
+    "算力",
+    "标价",
+    "推演"
+   ],
+   "author": "云帆出海 CloudSail",
+   "source": "GitHub Pages（HTTP 200 实测）",
+   "url": "https://sinyu1998-eng.github.io/compute/",
+   "state": "线上 200"
+  },
+  {
+   "id": "PAGE-opensilicon",
+   "num": "",
+   "type": "page",
+   "category": "research",
+   "title": "OpenSilicon 对标项目",
+   "summary": "第三方 GPU 基准框架定位、当代 GPU 适配与自动代码生成；不发布未复现跑分。",
+   "tags": [
+    "GPU",
+    "基准",
+    "对标"
+   ],
+   "author": "云帆出海 CloudSail",
+   "source": "GitHub Pages（HTTP 200 实测）",
+   "url": "https://sinyu1998-eng.github.io/opensilicon/",
+   "state": "线上 200"
+  },
+  {
+   "id": "PAGE-glasses-film",
+   "num": "",
+   "type": "page",
+   "category": "commerce",
+   "title": "CloudSail 眼镜功能全集与宣传片",
+   "summary": "32 项功能逐条标注已实现 / 工程目标 / 规划，配无声字幕宣传片。",
+   "tags": [
+    "眼镜",
+    "功能全集",
+    "宣传片"
+   ],
+   "author": "云帆出海 CloudSail",
+   "source": "GitHub Pages（HTTP 200 实测）",
+   "url": "https://sinyu1998-eng.github.io/glasses-film/",
+   "state": "线上 200"
+  },
+  {
+   "id": "PAGE-sdk",
+   "num": "",
+   "type": "page",
+   "category": "commerce",
+   "title": "SDK / broker 接入台",
+   "summary": "九段状态机、adapter 与凭据缺口状态如实呈现。",
+   "tags": [
+    "broker",
+    "SDK",
+    "NEEDS_CREDENTIAL"
+   ],
+   "author": "云帆出海 CloudSail",
+   "source": "GitHub Pages（HTTP 200 实测）",
+   "url": "https://sinyu1998-eng.github.io/sdk/",
+   "state": "线上 200"
+  },
+  {
+   "id": "PAGE-pay",
+   "num": "",
+   "type": "page",
+   "category": "commerce",
+   "title": "统一联系与付款中心 / CPK",
+   "summary": "全站统一浮标与 A/B 分桶；pay 段仍全 null，真实收款方式未接入。",
+   "tags": [
+    "CPK",
+    "A/B",
+    "pay=null"
+   ],
+   "author": "云帆出海 CloudSail",
+   "source": "GitHub Pages（HTTP 200 实测）",
+   "url": "https://sinyu1998-eng.github.io/pay/",
+   "state": "线上 200"
+  },
+  {
+   "id": "PAGE-intent",
+   "num": "",
+   "type": "page",
+   "category": "commerce",
+   "title": "客户意向登记页",
+   "summary": "客户意向收件箱，外部意向如实 0 条。",
+   "tags": [
+    "意向",
+    "收件箱"
+   ],
+   "author": "云帆出海 CloudSail",
+   "source": "GitHub Pages（HTTP 200 实测）",
+   "url": "https://sinyu1998-eng.github.io/intent/",
+   "state": "线上 200"
+  },
+  {
+   "id": "PAGE-research",
+   "num": "",
+   "type": "page",
+   "category": "research",
+   "title": "研究型个人网站",
+   "summary": "研究口径与可核验资产导航。",
+   "tags": [
+    "researcher",
+    "个人网站"
+   ],
+   "author": "云帆出海 CloudSail",
+   "source": "GitHub Pages（HTTP 200 实测）",
+   "url": "https://sinyu1998-eng.github.io/research/",
+   "state": "线上 200"
+  },
+  {
+   "id": "PAGE-ai-steam",
+   "num": "",
+   "type": "page",
+   "category": "steam-skill",
+   "title": "AI STEAM 逐条付费可用",
+   "summary": "每个 skill / agent 独立页面，Ed25519 授权码本地验签后直接使用。",
+   "tags": [
+    "逐条付费",
+    "Ed25519"
+   ],
+   "author": "云帆出海 CloudSail",
+   "source": "GitHub Pages（HTTP 200 实测）",
+   "url": "https://sinyu1998-eng.github.io/ai-steam/",
+   "state": "线上 200"
+  },
+  {
+   "id": "PAGE-ai-frontier-under-30",
+   "num": "",
+   "type": "page",
+   "category": "field",
+   "title": "AI Frontier 课程与证据",
+   "summary": "课程页、代码样本与证据包。",
+   "tags": [
+    "课程",
+    "证据包"
+   ],
+   "author": "云帆出海 CloudSail",
+   "source": "GitHub Pages（HTTP 200 实测）",
+   "url": "https://sinyu1998-eng.github.io/ai-frontier-under-30/",
+   "state": "线上 200"
+  },
+  {
+   "id": "PAGE-boli",
+   "num": "",
+   "type": "page",
+   "category": "field",
+   "title": "柏丽家具站",
+   "summary": "家具站重配置与教程配套页面。",
+   "tags": [
+    "家具",
+    "站点"
+   ],
+   "author": "云帆出海 CloudSail",
+   "source": "GitHub Pages（HTTP 200 实测）",
+   "url": "https://sinyu1998-eng.github.io/boli/",
+   "state": "线上 200"
+  },
+  {
+   "id": "PAGE-raumplus",
+   "num": "",
+   "type": "page",
+   "category": "field",
+   "title": "raumplus 方案",
+   "summary": "方案演示页面。",
+   "tags": [
+    "方案",
+    "演示"
+   ],
+   "author": "云帆出海 CloudSail",
+   "source": "GitHub Pages（HTTP 200 实测）",
+   "url": "https://sinyu1998-eng.github.io/raumplus/",
+   "state": "线上 200"
+  },
+  {
+   "id": "PAGE-qianru-huang-bio",
+   "num": "",
+   "type": "page",
+   "category": "research",
+   "title": "英文个人简介",
+   "summary": "英文 Bio 与 schema.org 联系信息。",
+   "tags": [
+    "Bio",
+    "English"
+   ],
+   "author": "云帆出海 CloudSail",
+   "source": "GitHub Pages（HTTP 200 实测）",
+   "url": "https://sinyu1998-eng.github.io/qianru-huang-bio/",
+   "state": "线上 200"
+  }
+ ]
+}

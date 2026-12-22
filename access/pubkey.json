@@ -1,0 +1,7 @@
+{
+  "alg": "Ed25519",
+  "kty": "OKP",
+  "crv": "Ed25519",
+  "x": "8zSu34f0MkfjoH1hFklLgWaf7E16xPu7V1OSRblHx5A",
+  "note": "Public verification key only. The signing key is kept offline by the issuer and is never shipped to this site."
+}
